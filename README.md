@@ -60,6 +60,15 @@ inside their creation slot, leaving only quota trades). At double fees the
 dev net PnL stays positive (+1.295 SOL by grade-local). Two executions
 produce byte-identical action logs.
 
+Concentration is the honest caveat: the 3 best coins made 69% of the dev
+gains (without them the dev net is -0.06 SOL), and grade-local's block
+surrogates — rebuilt windows that scramble trade blocks and with them the
+graduation paths this strategy rides — lose money in 17 of 20 copies
+(median -2.28 SOL, p90 +0.53 SOL). The final window is a real contiguous
+6 hours, where the overlapping-window evidence above is the closer guide,
+but a final window with few tradeable graduations can still land near the
+quota lane's small loss.
+
 ## Layout
 
 - `main.ts` — entrypoint run by the grader (`node /bot/main.ts`)
